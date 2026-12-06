@@ -1,0 +1,2 @@
+# Prestigia Group LLC website
+Static HTML/CSS/JS; no build step. Replace repository files with the contents of this ZIP (at repository root). Vercel: keep existing project, add prestigiaconsulting.com and www.prestigiaconsulting.com in Settings > Domains and follow DNS instructions. Contact form opens an email draft; no server submission. Public header uses the supplied compass monogram with legal company name because DBA is deferred. Full approved consulting lockup is retained in assets/brand for later use. Review privacy text before publishing.

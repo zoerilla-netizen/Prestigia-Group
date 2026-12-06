@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://prestigiaconsulting.com/sitemap.xml
